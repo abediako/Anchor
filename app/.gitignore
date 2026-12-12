@@ -1,0 +1,36 @@
+# Local configuration and API keys
+local.properties
+**/local.properties
+.env
+.env.*
+!.env.example
+
+# Android Studio and Gradle
+.gradle/
+**/build/
+.idea/
+*.iml
+.externalNativeBuild/
+.cxx/
+captures/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Signing credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Firebase Admin SDK credentials (private keys)
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "606537224768",
+    "project_id": "anchor-fde31",
+    "storage_bucket": "anchor-fde31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606537224768:android:6200a4ba17e092c5cf85a5",
+        "android_client_info": {
+          "package_name": "edu.virginia.cs4720.fdu5py"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606537224768-l9553315946o52rroqiigachg44mg61q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.virginia.cs4720.fdu5py",
+            "certificate_hash": "f4cfd0248ad97ebfc4b67ee8cc498e4d1b13d8bc"
+          }
+        },
+        {
+          "client_id": "606537224768-2rkh43gv1m7db8k17kotdirqjeu52vgi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT24ROf18eT8W4__7MjvugEsNSB3O8P3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606537224768-2rkh43gv1m7db8k17kotdirqjeu52vgi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
